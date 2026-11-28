@@ -60,9 +60,9 @@ Worker,Employer,Role,Date
 
 |Worker   | Continuity|
 |-------- | ----------|
-| John    | 3 |
-| Mary    | 2 |
-| Paul  | 1|
+| 1435    | 3 |
+| 135    | 2 |
+| 456  | 1|
 
 ```
 The output is saved as: 
@@ -124,7 +124,7 @@ Worker-Activity
 ├── worker_continuity.py # Main script for calculating worker continuity
 ├── worker_activity.csv # Input dataset (sample)
 ├── results.csv # Output generated after running the script
-├── run.sh # Bash script for automation (optional)
+├── run_app.sh # Bash script for automation (optional)
 └── README.md # Project documentation
 
 ```
