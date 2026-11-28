@@ -73,6 +73,7 @@ def work_continuity(dataset):
 
             #save the data as "results.csv"
             final_data.to_csv("results.csv",index=False)
+            return final_data
     else:
         return f"The algorithm expect a DataFrame object, however a {type(dataset)} object was passed"
             
