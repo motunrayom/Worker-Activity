@@ -1,5 +1,5 @@
 #!/bin/bash
 
-source "Provide the file path where the python script resides" #Enter the right source where the python script resides. 
+cd "$(dirname "$0")"
 
-py worker_continuity.py
+python3 worker_continuity.py
