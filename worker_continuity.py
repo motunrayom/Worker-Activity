@@ -64,12 +64,12 @@ def work_continuity(dataset):
                         current += 1
                     else:
                         current = 1
-                  continuity[worker] = max(continuity.get(worker, 0), current)      
+                continuity[worker] = max(continuity.get(worker, 0), current)      
             #save the result into a DataFrame object
             final_data = pd.DataFrame(zip(continuity.keys(),continuity.values()),columns=["Worker","Continuity"])
             
             #sort the Dataframe with respect to Continuity (In descending order)
-            final_data.sort_values(by="Continuity",ascending = False,inplace=True)
+            final_data = final_data.sort_values(by="Continuity",ascending = False)
 
             #save the data as "results.csv"
             final_data.to_csv("results.csv",index=False)
