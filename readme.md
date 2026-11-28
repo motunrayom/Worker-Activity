@@ -55,15 +55,12 @@ Worker,Employer,Role,Date
 
 ## 📊 Output Sample
 
-```
-
 |Worker   | Continuity|
 |-------- | ----------|
 | 1435    | 3 |
 | 135    | 2 |
 | 456  | 1|
 
-```
 The output is saved as: 
 
 ```
