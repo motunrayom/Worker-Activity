@@ -24,19 +24,18 @@ This solution processes worker activity logs and calculates a **continuity score
 
 - Python
 - Pandas
-- Datetime module
 - CSV-based data processing
 
 ## ⚙️ How It Works
 
  1. Loads worker activity dataset.
- 2. Sorts activity by Worker.
+ 2. Sorts activity by Worker and date.
  3. Compares consecutive records.
  4. Checks:
     - Activity gap ≤ 6 days
     - No employer change
     - No role change
- 5. Computes a continuity score.
+ 5. Computes each worker's longest continuous streak.
  6. Outputs ranked results to `results.csv`.
 
 ## 📊 Example Input Dataset
